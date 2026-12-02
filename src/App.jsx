@@ -382,12 +382,12 @@ function AnchorSection() {
 // ];
 
 const videoTestimonials = [
-  { src: "/videos/testimonial1.mp4", poster: "/images/testimonials/testimonialp1.jpg" },
-  { src: "/videos/testimonial2.mp4", poster: "/images/testimonials/testimonialp2.jpg" },
-  { src: "/videos/testimonial3.mp4", poster: "/images/testimonials/testimonialp3.jpg" },
-  { src: "/videos/testimonial4.mp4", poster: "/images/testimonials/testimonialp4.jpg" },
-  { src: "/videos/testimonial5.mp4", poster: "/images/testimonials/testimonialp5.jpg" },
-  { src: "/videos/testimonial6.mp4", poster: "/images/testimonials/testimonialp6.jpg" },
+  { src: "/videos/testimonial1.mp4", poster: "/images/testimonialp1.jpg" },
+  { src: "/videos/testimonial2.mp4", poster: "/images/testimonialp2.jpg" },
+  { src: "/videos/testimonial3.mp4", poster: "/images/testimonialp3.jpg" },
+  { src: "/videos/testimonial4.mp4", poster: "/images/testimonialp4.jpg" },
+  { src: "/videos/testimonial5.mp4", poster: "/images/testimonialp5.jpg" },
+  { src: "/videos/testimonial6.mp4", poster: "/images/testimonialp6.jpg" },
 ];
 
 function Testimonials() {
