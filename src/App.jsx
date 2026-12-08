@@ -10,7 +10,7 @@ const highlights = [
   {
     number: "01",
     title: "Celebrations that people remember",
-    category: "Events & Event Management",
+    category: "Wedding Planner & Event Management",
     image: "/images/services/eventmimages/eventm02.png",
     description: "Weddings, social celebrations and live entertainment, planned and executed end to end.",
     slug: "event-management"
@@ -35,7 +35,7 @@ const highlights = [
 
 // The five services highlighted in the hero (text only, not links)
 const heroServices = [
-  "Events & Event Management",
+  "Wedding Planner & Corporate Events",
   "Advertising & Brand Promotions",
   "Commercial Ads & Media Production",
   "Anchoring & Live Hosting",

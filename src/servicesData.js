@@ -7,7 +7,7 @@ export const services = [
   {
     number: "01",
     slug: "event-management",
-    title: "Events & Event Management",
+    title: "Wedding Planner & Corporate Events",
     description:
       "We plan, manage and execute memorable events, from corporate gatherings and award ceremonies to weddings, social celebrations, product launches and live entertainment.",
     offerings: [
